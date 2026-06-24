@@ -41,7 +41,7 @@
     "universal-cookie": "^4.0.3"
   },
   "devDependencies": {
-    "@babel/core": "7.3.4",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "^7.4.2",
     "@storybook/addon-actions": "^5.0.10",
     "@storybook/addon-links": "^5.0.10",
